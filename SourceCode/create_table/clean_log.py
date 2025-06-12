@@ -1,5 +1,6 @@
 import os
 
+#
 def clear_log_file(log_filename="logs/install_sid.log"):
     try:
         # 构建路径（适配相对路径）
