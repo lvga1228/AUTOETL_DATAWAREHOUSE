@@ -1,0 +1,22 @@
+COPY INTO STG.STG_CHAMBRE (
+    NO_CHAMBRE, NOM_CHAMBRE, NO_ETAGE,
+    NOM_BATIMENT, TYPE_CHAMBRE, PRIX_JOUR, DT_CREATION
+)
+FROM (
+    SELECT
+        $2::INTEGER,       -- NO_CHAMBRE
+        $3::STRING,        -- NOM_CHAMBRE
+        $4::INTEGER,       -- NO_ETAGE
+        $5::STRING,        -- NOM_BATIMENT
+        $6::STRING,        -- TYPE_CHAMBRE
+        $7::INTEGER,       -- PRIX_JOUR
+        $8::DATE           -- DT_CREATION
+    FROM @PROJETNF26.PUBLIC.MY_STAGE
+)
+FILE_FORMAT = (
+    TYPE = 'CSV',
+    FIELD_DELIMITER = ';',
+    SKIP_HEADER = 1
+)
+PATTERN = '.*CHAMBRE_{{DATE}}.txt'
+ON_ERROR = 'CONTINUE';

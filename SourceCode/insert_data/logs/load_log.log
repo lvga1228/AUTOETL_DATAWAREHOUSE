@@ -1,0 +1,324 @@
+[2025-06-06 02:22:44] Début de l’exécution de launch_load_sid.py
+[2025-06-06 02:22:44] Fichier introuvable: load_scripts/load_stg_chambre.sql
+[2025-06-06 02:22:44] Fichier introuvable: load_scripts/load_stg_traitement.sql
+[2025-06-06 02:22:44] Fichier introuvable: load_scripts/load_stg_personnel.sql
+[2025-06-06 02:22:44] Fichier introuvable: load_scripts/load_stg_patient.sql
+[2025-06-06 02:22:44] Fichier introuvable: load_scripts/load_stg_consultation.sql
+[2025-06-06 02:22:44] Fichier introuvable: load_scripts/load_stg_hospitalisation.sql
+[2025-06-06 02:22:44] Fichier introuvable: load_scripts/load_stg_medicament.sql
+[2025-06-06 02:22:44] Tous les scripts de chargement ont été exécutés
+[2025-06-06 02:23:37] Début de l’exécution de launch_load_sid.py
+[2025-06-06 02:23:37] Échec: COPY INTO STG_CHAMBRE
+FROM @my_stage/BDD_HOSPITAL_2024*/CHAMBRE_*.txt
+FILE_FORMA... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:23:37] Échec: COPY INTO STG_TRAITEMENT
+FROM @my_stage/BDD_HOSPITAL_2024*/TRAITEMENT_*.txt
+FILE... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:23:37] Échec: COPY INTO STG_PERSONNEL
+FROM @my_stage/BDD_HOSPITAL_2024*/PERSONNEL_*.txt
+FILE_F... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:23:37] Échec: COPY INTO STG_PATIENT
+FROM @my_stage/BDD_HOSPITAL_2024*/PATIENT_*.txt
+FILE_FORMA... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:23:38] Échec: COPY INTO STG_CONSULTATION
+FROM @my_stage/BDD_HOSPITAL_2024*/CONSULTATION_*.txt
+... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:23:38] Échec: COPY INTO STG_HOSPITALISATION
+FROM @my_stage/BDD_HOSPITAL_2024*/HOSPITALISATION_... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:23:38] Échec: COPY INTO STG_MEDICAMENT
+FROM @my_stage/BDD_HOSPITAL_2024*/MEDICAMENT_*.txt
+FILE... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:23:38] Tous les scripts de chargement ont été exécutés
+[2025-06-06 02:25:49] Début de l’exécution de launch_load_sid.py
+[2025-06-06 02:25:49] Échec: COPY INTO STG_CHAMBRE
+FROM @my_stage/BDD_HOSPITAL_2024*/CHAMBRE_*.txt
+FILE_FORMA... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:25:49] Échec: COPY INTO STG_TRAITEMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/TRA... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:25:49] Échec: COPY INTO STG_PERSONNEL
+FROM @my_stage/BDD_HOSPITAL_2024*/PERSONNEL_*.txt
+FILE_F... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:25:49] Échec: COPY INTO STG_PATIENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/PATIEN... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:25:49] Échec: COPY INTO STG_CONSULTATION
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/C... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:25:49] Échec: COPY INTO STG_HOSPITALISATION
+FROM @my_stage/BDD_HOSPITAL_2024*/HOSPITALISATION_... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:25:49] Échec: COPY INTO STG_MEDICAMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/MED... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:25:49] Tous les scripts de chargement ont été exécutés
+[2025-06-06 02:26:41] Début de l’exécution de launch_load_sid.py
+[2025-06-06 02:26:41] Échec: COPY INTO STG_CHAMBRE
+FROM @my_stage/BDD_HOSPITAL_2024*/CHAMBRE_*.txt
+FILE_FORMA... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:26:41] Échec: COPY INTO STG_TRAITEMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/TRA... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:26:41] Échec: COPY INTO STG_PERSONNEL
+FROM @my_stage/BDD_HOSPITAL_2024*/PERSONNEL_*.txt
+FILE_F... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:26:41] Échec: COPY INTO STG_PATIENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/PATIEN... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:26:41] Échec: COPY INTO STG_CONSULTATION
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/C... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:26:41] Échec: COPY INTO STG_HOSPITALISATION
+FROM @my_stage/BDD_HOSPITAL_2024*/HOSPITALISATION_... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:26:41] Échec: COPY INTO STG_MEDICAMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/MED... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:26:41] Tous les scripts de chargement ont été exécutés
+[2025-06-06 02:33:30] Début de l’exécution de launch_load_sid.py
+[2025-06-06 02:33:30] Échec: COPY INTO STG_CHAMBRE
+FROM @my_stage/BDD_HOSPITAL_2024*/CHAMBRE_*.txt
+FILE_FORMA... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:33:30] Échec: COPY INTO STG_TRAITEMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/TRA... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:33:30] Échec: COPY INTO STG_PERSONNEL
+FROM @my_stage/BDD_HOSPITAL_2024*/PERSONNEL_*.txt
+FILE_F... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:33:30] Échec: COPY INTO STG_PATIENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/PATIEN... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:33:30] Échec: COPY INTO STG_CONSULTATION
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/C... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:33:30] Échec: COPY INTO STG_HOSPITALISATION
+FROM @my_stage/BDD_HOSPITAL_2024*/HOSPITALISATION_... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:33:30] Échec: COPY INTO STG_MEDICAMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/MED... → 002003 (02000): SQL compilation error:
+Stage 'PROJETNF26.PUBLIC.MY_STAGE' does not exist or not authorized.
+[2025-06-06 02:33:30] Tous les scripts de chargement ont été exécutés
+[2025-06-06 02:39:41] Début de l’exécution de launch_load_sid.py
+[2025-06-06 02:39:41] Succès: COPY INTO STG_CHAMBRE
+FROM @my_stage/BDD_HOSPITAL_2024*/CHAMBRE_*.txt
+FILE_FORMA...
+[2025-06-06 02:39:42] Succès: COPY INTO STG_TRAITEMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/TRA...
+[2025-06-06 02:39:42] Succès: COPY INTO STG_PERSONNEL
+FROM @my_stage/BDD_HOSPITAL_2024*/PERSONNEL_*.txt
+FILE_F...
+[2025-06-06 02:39:42] Succès: COPY INTO STG_PATIENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/PATIEN...
+[2025-06-06 02:39:43] Succès: COPY INTO STG_CONSULTATION
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/C...
+[2025-06-06 02:39:43] Succès: COPY INTO STG_HOSPITALISATION
+FROM @my_stage/BDD_HOSPITAL_2024*/HOSPITALISATION_...
+[2025-06-06 02:39:43] Succès: COPY INTO STG_MEDICAMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/MED...
+[2025-06-06 02:39:43] Tous les scripts de chargement ont été exécutés
+[2025-06-06 02:49:49] Début de l’exécution de launch_load_sid.py
+[2025-06-06 02:49:51] Succès: COPY INTO STG_CHAMBRE
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_20240429/CHA...
+[2025-06-06 02:49:51] Succès: COPY INTO STG_TRAITEMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/TRA...
+[2025-06-06 02:49:52] Succès: COPY INTO STG_PERSONNEL
+FROM @my_stage/BDD_HOSPITAL_2024*/PERSONNEL_*.txt
+FILE_F...
+[2025-06-06 02:49:52] Succès: COPY INTO STG_PATIENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/PATIEN...
+[2025-06-06 02:49:53] Succès: COPY INTO STG_CONSULTATION
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/C...
+[2025-06-06 02:49:53] Succès: COPY INTO STG_HOSPITALISATION
+FROM @my_stage/BDD_HOSPITAL_2024*/HOSPITALISATION_...
+[2025-06-06 02:49:53] Succès: COPY INTO STG_MEDICAMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/MED...
+[2025-06-06 02:49:53] Tous les scripts de chargement ont été exécutés
+[2025-06-06 02:59:23] Début de l’exécution de launch_load_sid.py
+[2025-06-06 02:59:23] Échec: COPY INTO STG_CHAMBRE
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_20240429/CHA... → 001003 (42000): SQL compilation error:
+syntax error line 3 at position 57 unexpected '''.
+[2025-06-06 02:59:24] Échec: ' SKIP_HEADER=1)
+ON_ERROR = 'CONTINUE'... → 001003 (42000): SQL compilation error:
+syntax error line 1 at position 0 unexpected '' SKIP_HEADER=1)
+ON_ERROR = ''.
+[2025-06-06 02:59:24] Échec: COPY INTO STG_TRAITEMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/TRA... → 001003 (42000): SQL compilation error:
+syntax error line 3 at position 55 unexpected '''.
+[2025-06-06 02:59:24] Échec: ' SKIP_HEADER=1)
+ON_ERROR = 'CONTINUE'... → 001003 (42000): SQL compilation error:
+syntax error line 1 at position 0 unexpected '' SKIP_HEADER=1)
+ON_ERROR = ''.
+[2025-06-06 02:59:24] Échec: COPY INTO STG_PERSONNEL
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/PERS... → 001003 (42000): SQL compilation error:
+syntax error line 3 at position 55 unexpected '''.
+[2025-06-06 02:59:24] Échec: ' SKIP_HEADER=1)
+ON_ERROR = 'CONTINUE'... → 001003 (42000): SQL compilation error:
+syntax error line 1 at position 0 unexpected '' SKIP_HEADER=1)
+ON_ERROR = ''.
+[2025-06-06 02:59:24] Échec: COPY INTO STG_PATIENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/PATIEN... → 001003 (42000): SQL compilation error:
+syntax error line 3 at position 57 unexpected '''.
+[2025-06-06 02:59:24] Échec: ' SKIP_HEADER=1)
+ON_ERROR = 'CONTINUE'... → 001003 (42000): SQL compilation error:
+syntax error line 1 at position 0 unexpected '' SKIP_HEADER=1)
+ON_ERROR = ''.
+[2025-06-06 02:59:24] Échec: COPY INTO STG_CONSULTATION
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/C... → 001003 (42000): SQL compilation error:
+syntax error line 3 at position 55 unexpected '''.
+[2025-06-06 02:59:24] Échec: ' SKIP_HEADER=1)
+ON_ERROR = 'CONTINUE'... → 001003 (42000): SQL compilation error:
+syntax error line 1 at position 0 unexpected '' SKIP_HEADER=1)
+ON_ERROR = ''.
+[2025-06-06 02:59:24] Échec: COPY INTO STG_HOSPITALISATION
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024... → 001003 (42000): SQL compilation error:
+syntax error line 3 at position 55 unexpected '''.
+[2025-06-06 02:59:24] Échec: ' SKIP_HEADER=1)
+ON_ERROR = 'CONTINUE'... → 001003 (42000): SQL compilation error:
+syntax error line 1 at position 0 unexpected '' SKIP_HEADER=1)
+ON_ERROR = ''.
+[2025-06-06 02:59:25] Échec: COPY INTO STG_MEDICAMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/MED... → 001003 (42000): SQL compilation error:
+syntax error line 3 at position 55 unexpected '''.
+[2025-06-06 02:59:25] Échec: ' SKIP_HEADER=1)
+ON_ERROR = 'CONTINUE'... → 001003 (42000): SQL compilation error:
+syntax error line 1 at position 0 unexpected '' SKIP_HEADER=1)
+ON_ERROR = ''.
+[2025-06-06 02:59:25] Tous les scripts de chargement ont été exécutés
+[2025-06-06 03:02:55] Début de l’exécution de launch_load_sid.py
+[2025-06-06 03:02:55] Échec: COPY INTO STG_CHAMBRE
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/CHAMBR... → 001003 (42000): SQL compilation error:
+syntax error line 5 at position 22 unexpected '''.
+[2025-06-06 03:02:55] Échec: '
+    FIELD_OPTIONALLY_ENCLOSED_BY = '"'
+    SKIP_HEADER = 1
+)
+ON_ERROR = 'CONTI... → 001003 (42000): SQL compilation error:
+parse error line 5 at position 21 near '<EOF>'.
+syntax error line 1 at position 0 unexpected ''
+    FIELD_OPTIONALLY_ENCLOSED_BY = ''.
+[2025-06-06 03:02:55] Échec: COPY INTO STG_TRAITEMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/TRA... → 001003 (42000): SQL compilation error:
+syntax error line 3 at position 55 unexpected '''.
+[2025-06-06 03:02:55] Échec: ' SKIP_HEADER=1)
+ON_ERROR = 'CONTINUE'... → 001003 (42000): SQL compilation error:
+syntax error line 1 at position 0 unexpected '' SKIP_HEADER=1)
+ON_ERROR = ''.
+[2025-06-06 03:02:55] Échec: COPY INTO STG_PERSONNEL
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/PERS... → 001003 (42000): SQL compilation error:
+syntax error line 3 at position 55 unexpected '''.
+[2025-06-06 03:02:55] Échec: ' SKIP_HEADER=1)
+ON_ERROR = 'CONTINUE'... → 001003 (42000): SQL compilation error:
+syntax error line 1 at position 0 unexpected '' SKIP_HEADER=1)
+ON_ERROR = ''.
+[2025-06-06 03:02:55] Échec: COPY INTO STG_PATIENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/PATIEN... → 001003 (42000): SQL compilation error:
+syntax error line 3 at position 57 unexpected '''.
+[2025-06-06 03:02:55] Échec: ' SKIP_HEADER=1)
+ON_ERROR = 'CONTINUE'... → 001003 (42000): SQL compilation error:
+syntax error line 1 at position 0 unexpected '' SKIP_HEADER=1)
+ON_ERROR = ''.
+[2025-06-06 03:02:55] Échec: COPY INTO STG_CONSULTATION
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/C... → 001003 (42000): SQL compilation error:
+syntax error line 3 at position 55 unexpected '''.
+[2025-06-06 03:02:55] Échec: ' SKIP_HEADER=1)
+ON_ERROR = 'CONTINUE'... → 001003 (42000): SQL compilation error:
+syntax error line 1 at position 0 unexpected '' SKIP_HEADER=1)
+ON_ERROR = ''.
+[2025-06-06 03:02:56] Échec: COPY INTO STG_CONSULTATION
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/C... → 001003 (42000): SQL compilation error:
+syntax error line 5 at position 22 unexpected '''.
+[2025-06-06 03:02:56] Échec: '
+    FIELD_OPTIONALLY_ENCLOSED_BY = '"'
+    SKIP_HEADER = 1
+)
+ON_ERROR = 'CONTI... → 001003 (42000): SQL compilation error:
+parse error line 5 at position 21 near '<EOF>'.
+syntax error line 1 at position 0 unexpected ''
+    FIELD_OPTIONALLY_ENCLOSED_BY = ''.
+[2025-06-06 03:02:56] Échec: COPY INTO STG_HOSPITALISATION
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024... → 001003 (42000): SQL compilation error:
+syntax error line 5 at position 22 unexpected '''.
+[2025-06-06 03:02:56] Échec: '
+    FIELD_OPTIONALLY_ENCLOSED_BY = '"'
+    SKIP_HEADER = 1
+)
+ON_ERROR = 'CONTI... → 001003 (42000): SQL compilation error:
+parse error line 5 at position 21 near '<EOF>'.
+syntax error line 1 at position 0 unexpected ''
+    FIELD_OPTIONALLY_ENCLOSED_BY = ''.
+[2025-06-06 03:02:56] Échec: COPY INTO STG_MEDICAMENT
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_2024*/MED... → 001003 (42000): SQL compilation error:
+syntax error line 3 at position 55 unexpected '''.
+[2025-06-06 03:02:56] Échec: ' SKIP_HEADER=1)
+ON_ERROR = 'CONTINUE'... → 001003 (42000): SQL compilation error:
+syntax error line 1 at position 0 unexpected '' SKIP_HEADER=1)
+ON_ERROR = ''.
+[2025-06-06 03:02:56] Tous les scripts de chargement ont été exécutés
+[2025-06-06 03:05:37] Début de l’exécution de launch_load_sid.py
+[2025-06-06 03:05:37] Échec: COPY INTO STG_CHAMBRE
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_20240429/CHA... → 001003 (42000): SQL compilation error:
+syntax error line 5 at position 22 unexpected '''.
+[2025-06-06 03:05:37] Échec: '
+    FIELD_OPTIONALLY_ENCLOSED_BY = '"'
+    SKIP_HEADER = 1
+)
+ON_ERROR = 'CONTI... → 001003 (42000): SQL compilation error:
+parse error line 5 at position 21 near '<EOF>'.
+syntax error line 1 at position 0 unexpected ''
+    FIELD_OPTIONALLY_ENCLOSED_BY = ''.
+[2025-06-06 03:05:37] Tous les scripts de chargement ont été exécutés
+[2025-06-06 03:06:38] Début de l’exécution de launch_load_sid.py
+[2025-06-06 03:06:38] Échec: COPY INTO STG_CHAMBRE
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_20240429/CHA... → 001003 (42000): SQL compilation error:
+syntax error line 5 at position 22 unexpected '''.
+[2025-06-06 03:06:38] Échec: '
+    FIELD_OPTIONALLY_ENCLOSED_BY = '\"'
+    SKIP_HEADER = 1
+)
+ON_ERROR = 'CONT... → 001003 (42000): SQL compilation error:
+syntax error line 1 at position 0 unexpected ''
+    FIELD_OPTIONALLY_ENCLOSED_BY = ''.
+[2025-06-06 03:06:38] Tous les scripts de chargement ont été exécutés
+[2025-06-06 03:07:23] Début de l’exécution de launch_load_sid.py
+[2025-06-06 03:07:23] Échec: COPY INTO STG_CHAMBRE
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_20240429/CHA... → 001003 (42000): SQL compilation error:
+syntax error line 5 at position 22 unexpected '''.
+[2025-06-06 03:07:23] Échec: '
+    FIELD_OPTIONALLY_ENCLOSED_BY = '"'
+    SKIP_HEADER = 1
+)
+ON_ERROR = 'CONTI... → 001003 (42000): SQL compilation error:
+parse error line 5 at position 21 near '<EOF>'.
+syntax error line 1 at position 0 unexpected ''
+    FIELD_OPTIONALLY_ENCLOSED_BY = ''.
+[2025-06-06 03:07:23] Tous les scripts de chargement ont été exécutés
+[2025-06-06 03:07:47] Début de l’exécution de launch_load_sid.py
+[2025-06-06 03:07:48] Succès: COPY INTO STG_CHAMBRE
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_20240429/CHA...
+[2025-06-06 03:07:48] Tous les scripts de chargement ont été exécutés
+[2025-06-06 03:09:07] Début de l’exécution de launch_load_sid.py
+[2025-06-06 03:09:07] Échec: COPY INTO STG_CHAMBRE 
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_20240429/CH... → 001003 (42000): SQL compilation error:
+syntax error line 3 at position 38 unexpected '''.
+[2025-06-06 03:09:07] Échec: ' FIELD_OPTIONALLY_ENCLOSED_BY='"' SKIP_HEADER=1) 
+ON_ERROR='CONTINUE'... → 001003 (42000): SQL compilation error:
+parse error line 2 at position 19 near '<EOF>'.
+syntax error line 1 at position 0 unexpected '' FIELD_OPTIONALLY_ENCLOSED_BY=''.
+[2025-06-06 03:09:07] Tous les scripts de chargement ont été exécutés
+[2025-06-06 03:09:32] Début de l’exécution de launch_load_sid.py
+[2025-06-06 03:09:33] Succès: COPY INTO STG_CHAMBRE 
+FROM @PROJETNF26.PUBLIC.MY_STAGE/BDD_HOSPITAL_20240429/CH...
+[2025-06-06 03:09:33] Tous les scripts de chargement ont été exécutés
