@@ -1,0 +1,87 @@
+1、personnel表里的##应该是小时，目前全替换成-00-
+2、从id_personnel表插入至O_INDV中，有一列全为null，统一修改为1900-01-01且后面三行数据位置，全改为inconnu
+
+
+3、需要工作表（）
+4、Airflow自动生成日志，不需要TCH
+5、Tret_id：应为 INTEGER
+Room_num：应为 INTEGER
+COUT_HOSP（住院费用？）：应为 INTEGER
+6、PI 代表 Primary Index（主索引），它的作用是 提高数据处理的性能。
+7、虽然字段名是 NULLABLE，但它的实际逻辑是相反的——是“必填”。
+8、你们要创建 两个 DAG：
+DAG名称	    用途说明
+安装链DAG	用于创建数据库（STG, WRK, CORE）和表结构（运行 .sal 脚本）
+加载链DAG	用于从 Staging 逐步加载数据到 Socle，包括转换逻辑和业务指标
+9、一次加载一天的数据/
+10、合并表时ID要唯一，不重复，比如personnel和patient表
+11、如果 Excel 中没有定义 DATE_DEBUT_VALIDITE / DATE_FIN_VALIDITE，
+➡️ 就说明这些表 不需要历史化处理（delta historisation）。
+所以也就不需要自己添加这两列。
+----------------------------------------------------------------------------------
+什么是“Delta historisé”？
+这是一种数据历史记录策略，常用于数据仓库中的 慢变维（SCD Type 2）处理：
+每当某条记录更新时，不是直接覆盖，而是：
+把旧记录的 DATE_FIN_VALIDITE 设为当前时间；
+插入一条新记录，DATE_DEBUT_VALIDITE = 当前时间，DATE_FIN_VALIDITE = NULL（表示当前有效）。
+----------------------------------------------------------------------------------
+12、
+
+
+Lot 1：工作环境搭建与解决方案设计
+✅ 技术环境：
+--项目管理工具：自选（例如：Jira）
+--使用的数据库平台：Snowflake
+--文本编辑器：自选（例如：Notepad++）
+--版本控制工具：自选（例如：GitLab）
+--项目组交流平台：自选
+--客户沟通平台：Teams
+✅ 解决方案设计：
+--数据仓库的物理数据模型设计
+------------------------------------------------------------
+Lot 2：SID 系统的安装与数据摄取
+Lot 2.1：SID 的安装
+--编写用于创建数据库的脚本
+--编写用于创建数据表的脚本（每个数据库一个脚本）
+--编写 install_sid.py 脚本以执行 SID 安装过程
+📌 注意：
+--安装脚本应可以重复执行多次
+--每次执行都应正常结束，无报错
+--数据库如果已经存在则不重新创建
+--STG 表和 WRK 表每次都要重新创建
+--SOC 表和 TCH 表如果已存在则不重新创建
+--所有执行过程应被记录在一个 .log 文件中
+
+Lot 2.2 数据摄取（Ingestion des données）
+--开发用于加载 STG 表的 SQL 脚本
+--开发 launch_load_sid.py 脚本，用于执行 STG 表的数据加载
+------------------------------------------------------------
+Lot 3：数据仓库供数模块（Alimentation d’un datawarehouse）
+--开发 WRK 表的数据加载脚本
+--开发将数据转入 SOC 表的脚本
+--开发用于执行 .sql 脚本并追踪处理的控制函数
+--扩展 launch_load_sid.py 脚本，以实现 SID 加载的执行
+
+ℹ️ 备注：
+--一次 RUN 的开始应在加载 STG 表之前
+--仅对 SQL 脚本执行追踪是强制的（STG 加载不追踪）
+--所有执行都必须记录到一个 .log 文件中
+------------------------------------------------------------
+Lot 4：KPI 计算与 Power BI 仪表盘开发
+--基于数据仓库中的表开发视图
+--将视图中的数据导出为 CSV 或 Excel 文件
+--使用导出的文件，在 Power BI 中开发仪表盘
+
+
+airflow users create \
+   --username admin \
+   --firstname Admin \
+   --lastname User \
+   --role Admin \
+   --email admin@example.com \
+   --password admin
+
+加载airflow
+cd ~/airflow
+source ~/airflow-env/venv/bin/activate  # 如果你用了虚拟环境
+airflow scheduler

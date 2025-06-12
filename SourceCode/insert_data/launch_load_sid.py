@@ -3,7 +3,7 @@ import snowflake.connector
 from datetime import datetime
 
 # === 模拟日期（只需修改这里） ===
-SIMULATION_DATE = "20240501"  # 你要模拟加载的数据日期
+SIMULATION_DATE = "20240502"  # 你要模拟加载的数据日期
 SUFFIX = SIMULATION_DATE[4:]  # 提取如 "0501" 用于拼接文件名
 
 # === Snowflake连接 ===
@@ -59,7 +59,7 @@ if __name__ == "__main__":
 
     log(f"🚀 Début du chargement pour la date simulée {SIMULATION_DATE}")
 
-    SIMULATION_DATE = "20240501"
+    SIMULATION_DATE = "20240502"
     pattern_suffix = SIMULATION_DATE[0:]  # "0501"
 
     load_scripts = [
