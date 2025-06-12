@@ -85,3 +85,6 @@ airflow users create \
 cd ~/airflow
 source ~/airflow-env/venv/bin/activate  # 如果你用了虚拟环境
 airflow scheduler
+
+
+get
