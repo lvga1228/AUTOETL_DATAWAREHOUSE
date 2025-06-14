@@ -91,36 +91,3 @@ airflow users create \
 cd ~/airflow
 source ~/airflow-env/venv/bin/activate  # 如果你用了虚拟环境
 airflow scheduler
-
-pkill -f airflow
-airflow scheduler &
-airflow webserver --port 8080 &
-
-
-
-#表的执行顺序--------------------------------------------------------------------
-第一阶段：加载基础维度表（主键自给）
-R_PART
-用于生成 PART_ID，基于 SRC_ID + SRC_TYP 构造 surrogate key
-所有引用人员/患者的表都依赖它
-R_MEDC
-药品维度表，MEDC_ID 要通过 CD_MEDICAMENT + CATG + MARQUE 联合构造
-🔹 第二阶段：加载依赖 R_PART 的人员或患者表（PART_ID 是外键）
-O_INDV
-引用 PART_ID → 从 R_PART 来
-包括人员和患者的基本信息
-O_TELP（电话）
-O_ADDR（地址）
-O_STFF（员工活动）
-→ 这些表都使用 PART_ID 作为外键，需要 R_PART 中先有对应实体
-🔹 第三阶段：依赖 R_PART 和 R_MEDC 的表
-O_TRET（治疗）
-CONS_ID, MEDC_ID, PART_ID 均来自前面加载的表
-特别是 MEDC_ID 是来自 R_MEDC
-🔹 第四阶段：事实型业务表
-O_CONS（咨询）
-引用医生的 PART_ID（从 R_PART 来） → STFF_ID
-引用患者的 PART_ID（从 R_PART 来） → PATN_ID
-O_HOSP（住院）
-引用 O_CONS 的 CONS_ID
-引用 R_PART 的医生 ID（非患者）
