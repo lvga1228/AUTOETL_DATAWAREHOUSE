@@ -7,3 +7,131 @@
 [2025-06-12 23:48:58] 🚀 Début du chargement pour la date simulée 20240502
 [2025-06-12 23:48:59] ✅ Succès: load_stg_chambre.sql
 [2025-06-12 23:48:59] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:24:45] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:24:47] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:24:48] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:24:48] ❌ Échec: load_stg_hospitalisation.sql → 000008 (0A000): Actual statement count 2 did not match the desired statement count 1.
+[2025-06-13 05:24:49] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:24:50] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:24:51] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:24:52] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:24:52] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:26:30] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:26:31] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:26:31] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:26:31] ❌ Échec: load_stg_hospitalisation.sql → 001003 (42000): SQL compilation error:
+syntax error line 18 at position 0 unexpected 'ON_ERROR'.
+[2025-06-13 05:26:32] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:26:32] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:26:33] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:26:33] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:26:33] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:29:06] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:29:07] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:29:08] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:29:08] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-13 05:29:09] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:29:10] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:29:10] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:29:11] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:29:11] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:34:14] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:34:15] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:34:15] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:34:16] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-13 05:34:17] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:34:18] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:34:18] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:34:19] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:34:19] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:38:19] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:38:20] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:38:20] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:38:21] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-13 05:38:22] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:38:23] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:38:24] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:38:24] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:38:24] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:39:46] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:39:46] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:39:48] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:39:48] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-13 05:39:48] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:39:49] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:39:49] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:39:50] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:39:50] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:41:14] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:41:15] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:41:16] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:41:17] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-13 05:41:18] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:41:18] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:41:19] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:41:20] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:41:20] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-14 23:17:58] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-14 23:17:59] Table STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-14 23:18:00] ✅ Succès: load_stg_chambre.sql
+[2025-06-14 23:18:01] Table STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-14 23:18:02] ✅ Succès: load_stg_consultation.sql
+[2025-06-14 23:18:02] Table STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-14 23:18:03] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-14 23:18:04] Table STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-14 23:18:05] ✅ Succès: load_stg_medicament.sql
+[2025-06-14 23:18:06] Table STG_PATIENT vidée (TRUNCATE)
+[2025-06-14 23:18:07] ✅ Succès: load_stg_patient.sql
+[2025-06-14 23:18:07] Table STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-14 23:18:08] ✅ Succès: load_stg_personnel.sql
+[2025-06-14 23:18:08] Table STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-14 23:18:09] ✅ Succès: load_stg_traitement.sql
+[2025-06-14 23:18:09] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-14 23:19:21] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-14 23:19:21] Table STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-14 23:19:22] ✅ Succès: load_stg_chambre.sql
+[2025-06-14 23:19:23] Table STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-14 23:19:23] ✅ Succès: load_stg_consultation.sql
+[2025-06-14 23:19:24] Table STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-14 23:19:25] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-14 23:19:25] Table STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-14 23:19:26] ✅ Succès: load_stg_medicament.sql
+[2025-06-14 23:19:27] Table STG_PATIENT vidée (TRUNCATE)
+[2025-06-14 23:19:28] ✅ Succès: load_stg_patient.sql
+[2025-06-14 23:19:28] Table STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-14 23:19:30] ✅ Succès: load_stg_personnel.sql
+[2025-06-14 23:19:30] Table STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-14 23:19:31] ✅ Succès: load_stg_traitement.sql
+[2025-06-14 23:19:31] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-14 23:20:24] 🚀 Début du chargement pour la date simulée 20240504
+[2025-06-14 23:20:25] Table STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-14 23:20:26] ✅ Succès: load_stg_chambre.sql
+[2025-06-14 23:20:26] Table STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-14 23:20:27] ✅ Succès: load_stg_consultation.sql
+[2025-06-14 23:20:27] Table STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-14 23:20:28] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-14 23:20:28] Table STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-14 23:20:29] ✅ Succès: load_stg_medicament.sql
+[2025-06-14 23:20:29] Table STG_PATIENT vidée (TRUNCATE)
+[2025-06-14 23:20:30] ✅ Succès: load_stg_patient.sql
+[2025-06-14 23:20:31] Table STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-14 23:20:32] ✅ Succès: load_stg_personnel.sql
+[2025-06-14 23:20:32] Table STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-14 23:20:33] ✅ Succès: load_stg_traitement.sql
+[2025-06-14 23:20:33] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-14 23:21:54] 🚀 Début du chargement pour la date simulée 20240504
+[2025-06-14 23:21:54] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-14 23:21:55] ✅ Succès: load_stg_chambre.sql
+[2025-06-14 23:21:55] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-14 23:21:56] ✅ Succès: load_stg_consultation.sql
+[2025-06-14 23:21:57] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-14 23:21:58] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-14 23:21:58] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-14 23:21:59] ✅ Succès: load_stg_medicament.sql
+[2025-06-14 23:21:59] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-14 23:22:00] ✅ Succès: load_stg_patient.sql
+[2025-06-14 23:22:01] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-14 23:22:02] ✅ Succès: load_stg_personnel.sql
+[2025-06-14 23:22:02] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-14 23:22:03] ✅ Succès: load_stg_traitement.sql
+[2025-06-14 23:22:03] ✅ Tous les scripts de chargement ont été exécutés

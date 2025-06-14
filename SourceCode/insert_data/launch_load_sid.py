@@ -2,10 +2,6 @@ import os
 import snowflake.connector
 from datetime import datetime
 
-# === 模拟日期（只需修改这里） ===
-SIMULATION_DATE = "20240502"  # 你要模拟加载的数据日期
-SUFFIX = SIMULATION_DATE[4:]  # 提取如 "0501" 用于拼接文件名
-
 # === Snowflake连接 ===
 conn = snowflake.connector.connect(
     user='18621650617',
@@ -48,7 +44,13 @@ def run_sql_file(filename, pattern_date):
         log(f"⚠️ Fichier introuvable: {full_path}")
 
 
-
+#在加载stg表前先清空数据
+def truncate_stg_table(table_name):
+    try:
+        cursor.execute(f"TRUNCATE TABLE {table_name}")
+        log(f"Table {table_name} vidée (TRUNCATE)")
+    except Exception as e:
+        log(f"Échec du TRUNCATE sur {table_name} → {e}")
 
 
 
@@ -57,20 +59,27 @@ if __name__ == "__main__":
     cursor.execute("USE DATABASE PROJETNF26")
     cursor.execute("USE SCHEMA PUBLIC")
 
+    SIMULATION_DATE = "20240504"
+    pattern_suffix = SIMULATION_DATE[0:]  
+
     log(f"🚀 Début du chargement pour la date simulée {SIMULATION_DATE}")
 
-    SIMULATION_DATE = "20240502"
-    pattern_suffix = SIMULATION_DATE[0:]  # "0501"
+    # 表名和脚本文件的映射
+    stg_table_scripts = {
+        "STG.STG_CHAMBRE": "load_stg_chambre.sql",
+        "STG.STG_CONSULTATION": "load_stg_consultation.sql",
+        "STG.STG_HOSPITALISATION": "load_stg_hospitalisation.sql",
+        "STG.STG_MEDICAMENT": "load_stg_medicament.sql",
+        "STG.STG_PATIENT": "load_stg_patient.sql",
+        "STG.STG_PERSONNEL": "load_stg_personnel.sql",
+        "STG.STG_TRAITEMENT": "load_stg_traitement.sql"
+    }
 
-    load_scripts = [
-        "load_stg_chambre.sql",
-        #"load_stg_patient.sql",
-        #"load_stg_consultation.sql",
-        # 添加其他表...
-    ]
+  
+    for table_name, script in stg_table_scripts.items():
+        truncate_stg_table(table_name)              # 清空表
+        run_sql_file(script, pattern_suffix)        # 加载数据
 
-    for script in load_scripts:
-        run_sql_file(script, pattern_suffix)
 
     log("✅ Tous les scripts de chargement ont été exécutés")
     cursor.close()
