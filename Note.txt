@@ -1,7 +1,13 @@
 1、personnel表里的##应该是小时，目前全替换成-00-
-2、从id_personnel表插入至O_INDV中，有一列全为null，统一修改为1900-01-01且后面三行数据位置，全改为inconnu
+2、从id_personnel表插入至O_INDV中，有一列全为null，统一修改为1900-01-01且后面三行数据位置，全改为null
+3、soc treatement3个映射一个？
+4、脚本传入变量	动态参数填充	自动化、Airflow、DBT
+OK 5、MEDC_CD	MEDC_CATG	MANF_BRND锁定唯一药品
+      ID和Fonction组合生成唯一ID
+6、执行循序1. R_PART 2. R_MEDC 3. O_INDV 4. O_TELP 5. O_ADDR 6. O_STFF 7. O_TRET 8. O_CONS 9. O_HOSP
 
 
+#teams问题-----------------------------------------------------------------------------------------------
 3、需要工作表（）
 4、Airflow自动生成日志，不需要TCH
 5、Tret_id：应为 INTEGER
@@ -27,7 +33,7 @@ DAG名称	    用途说明
 ----------------------------------------------------------------------------------
 12、
 
-
+#项目要求相关--------------------------------------------------------------------------------------
 Lot 1：工作环境搭建与解决方案设计
 ✅ 技术环境：
 --项目管理工具：自选（例如：Jira）
@@ -72,7 +78,7 @@ Lot 4：KPI 计算与 Power BI 仪表盘开发
 --将视图中的数据导出为 CSV 或 Excel 文件
 --使用导出的文件，在 Power BI 中开发仪表盘
 
-
+#airflow相关------------------------
 airflow users create \
    --username admin \
    --firstname Admin \
@@ -85,6 +91,3 @@ airflow users create \
 cd ~/airflow
 source ~/airflow-env/venv/bin/activate  # 如果你用了虚拟环境
 airflow scheduler
-
-
-get

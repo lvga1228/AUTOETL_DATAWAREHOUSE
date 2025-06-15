@@ -7,3 +7,2188 @@
 [2025-06-12 23:48:58] 🚀 Début du chargement pour la date simulée 20240502
 [2025-06-12 23:48:59] ✅ Succès: load_stg_chambre.sql
 [2025-06-12 23:48:59] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:24:45] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:24:47] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:24:48] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:24:48] ❌ Échec: load_stg_hospitalisation.sql → 000008 (0A000): Actual statement count 2 did not match the desired statement count 1.
+[2025-06-13 05:24:49] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:24:50] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:24:51] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:24:52] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:24:52] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:26:30] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:26:31] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:26:31] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:26:31] ❌ Échec: load_stg_hospitalisation.sql → 001003 (42000): SQL compilation error:
+syntax error line 18 at position 0 unexpected 'ON_ERROR'.
+[2025-06-13 05:26:32] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:26:32] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:26:33] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:26:33] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:26:33] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:29:06] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:29:07] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:29:08] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:29:08] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-13 05:29:09] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:29:10] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:29:10] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:29:11] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:29:11] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:34:14] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:34:15] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:34:15] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:34:16] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-13 05:34:17] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:34:18] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:34:18] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:34:19] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:34:19] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:38:19] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:38:20] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:38:20] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:38:21] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-13 05:38:22] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:38:23] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:38:24] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:38:24] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:38:24] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:39:46] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:39:46] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:39:48] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:39:48] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-13 05:39:48] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:39:49] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:39:49] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:39:50] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:39:50] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-13 05:41:14] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-13 05:41:15] ✅ Succès: load_stg_chambre.sql
+[2025-06-13 05:41:16] ✅ Succès: load_stg_consultation.sql
+[2025-06-13 05:41:17] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-13 05:41:18] ✅ Succès: load_stg_medicament.sql
+[2025-06-13 05:41:18] ✅ Succès: load_stg_patient.sql
+[2025-06-13 05:41:19] ✅ Succès: load_stg_personnel.sql
+[2025-06-13 05:41:20] ✅ Succès: load_stg_traitement.sql
+[2025-06-13 05:41:20] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-14 23:17:58] 🚀 Début du chargement pour la date simulée 20240502
+[2025-06-14 23:17:59] Table STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-14 23:18:00] ✅ Succès: load_stg_chambre.sql
+[2025-06-14 23:18:01] Table STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-14 23:18:02] ✅ Succès: load_stg_consultation.sql
+[2025-06-14 23:18:02] Table STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-14 23:18:03] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-14 23:18:04] Table STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-14 23:18:05] ✅ Succès: load_stg_medicament.sql
+[2025-06-14 23:18:06] Table STG_PATIENT vidée (TRUNCATE)
+[2025-06-14 23:18:07] ✅ Succès: load_stg_patient.sql
+[2025-06-14 23:18:07] Table STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-14 23:18:08] ✅ Succès: load_stg_personnel.sql
+[2025-06-14 23:18:08] Table STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-14 23:18:09] ✅ Succès: load_stg_traitement.sql
+[2025-06-14 23:18:09] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-14 23:19:21] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-14 23:19:21] Table STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-14 23:19:22] ✅ Succès: load_stg_chambre.sql
+[2025-06-14 23:19:23] Table STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-14 23:19:23] ✅ Succès: load_stg_consultation.sql
+[2025-06-14 23:19:24] Table STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-14 23:19:25] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-14 23:19:25] Table STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-14 23:19:26] ✅ Succès: load_stg_medicament.sql
+[2025-06-14 23:19:27] Table STG_PATIENT vidée (TRUNCATE)
+[2025-06-14 23:19:28] ✅ Succès: load_stg_patient.sql
+[2025-06-14 23:19:28] Table STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-14 23:19:30] ✅ Succès: load_stg_personnel.sql
+[2025-06-14 23:19:30] Table STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-14 23:19:31] ✅ Succès: load_stg_traitement.sql
+[2025-06-14 23:19:31] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-14 23:20:24] 🚀 Début du chargement pour la date simulée 20240504
+[2025-06-14 23:20:25] Table STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-14 23:20:26] ✅ Succès: load_stg_chambre.sql
+[2025-06-14 23:20:26] Table STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-14 23:20:27] ✅ Succès: load_stg_consultation.sql
+[2025-06-14 23:20:27] Table STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-14 23:20:28] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-14 23:20:28] Table STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-14 23:20:29] ✅ Succès: load_stg_medicament.sql
+[2025-06-14 23:20:29] Table STG_PATIENT vidée (TRUNCATE)
+[2025-06-14 23:20:30] ✅ Succès: load_stg_patient.sql
+[2025-06-14 23:20:31] Table STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-14 23:20:32] ✅ Succès: load_stg_personnel.sql
+[2025-06-14 23:20:32] Table STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-14 23:20:33] ✅ Succès: load_stg_traitement.sql
+[2025-06-14 23:20:33] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-14 23:21:54] 🚀 Début du chargement pour la date simulée 20240504
+[2025-06-14 23:21:54] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-14 23:21:55] ✅ Succès: load_stg_chambre.sql
+[2025-06-14 23:21:55] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-14 23:21:56] ✅ Succès: load_stg_consultation.sql
+[2025-06-14 23:21:57] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-14 23:21:58] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-14 23:21:58] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-14 23:21:59] ✅ Succès: load_stg_medicament.sql
+[2025-06-14 23:21:59] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-14 23:22:00] ✅ Succès: load_stg_patient.sql
+[2025-06-14 23:22:01] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-14 23:22:02] ✅ Succès: load_stg_personnel.sql
+[2025-06-14 23:22:02] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-14 23:22:03] ✅ Succès: load_stg_traitement.sql
+[2025-06-14 23:22:03] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-14 23:31:27] 🚀 Début du chargement pour la date simulée 20240504
+[2025-06-14 23:31:28] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-14 23:31:28] ✅ Succès: load_stg_chambre.sql
+[2025-06-14 23:31:29] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-14 23:31:30] ✅ Succès: load_stg_consultation.sql
+[2025-06-14 23:31:31] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-14 23:31:32] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-14 23:31:32] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-14 23:31:33] ✅ Succès: load_stg_medicament.sql
+[2025-06-14 23:31:34] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-14 23:31:35] ✅ Succès: load_stg_patient.sql
+[2025-06-14 23:31:35] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-14 23:31:36] ✅ Succès: load_stg_personnel.sql
+[2025-06-14 23:31:37] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-14 23:31:38] ✅ Succès: load_stg_traitement.sql
+[2025-06-14 23:31:38] ❌ Échec: copy_into_wrk.sql → 000008 (0A000): Actual statement count 2 did not match the desired statement count 1.
+[2025-06-14 23:31:38] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-14 23:34:49] 🚀 Début du chargement pour la date simulée 20240504
+[2025-06-14 23:34:50] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-14 23:34:50] ✅ Succès: load_stg_chambre.sql
+[2025-06-14 23:34:51] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-14 23:34:52] ✅ Succès: load_stg_consultation.sql
+[2025-06-14 23:34:52] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-14 23:34:53] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-14 23:34:54] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-14 23:34:54] ✅ Succès: load_stg_medicament.sql
+[2025-06-14 23:34:55] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-14 23:34:55] ✅ Succès: load_stg_patient.sql
+[2025-06-14 23:34:56] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-14 23:34:57] ✅ Succès: load_stg_personnel.sql
+[2025-06-14 23:34:57] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-14 23:34:58] ✅ Succès: load_stg_traitement.sql
+[2025-06-14 23:34:58] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.PUBLIC.WRK_CHAMBRE' does not exist or not authorized.
+[2025-06-14 23:34:58] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Object 'SOC_CHAMBRE' does not exist or not authorized.
+[2025-06-14 23:34:58] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-14 23:34:58] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-14 23:35:23] 🚀 Début du chargement pour la date simulée 20240504
+[2025-06-14 23:35:24] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-14 23:35:25] ✅ Succès: load_stg_chambre.sql
+[2025-06-14 23:35:25] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-14 23:35:26] ✅ Succès: load_stg_consultation.sql
+[2025-06-14 23:35:26] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-14 23:35:27] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-14 23:35:27] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-14 23:35:28] ✅ Succès: load_stg_medicament.sql
+[2025-06-14 23:35:29] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-14 23:35:30] ✅ Succès: load_stg_patient.sql
+[2025-06-14 23:35:30] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-14 23:35:31] ✅ Succès: load_stg_personnel.sql
+[2025-06-14 23:35:31] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-14 23:35:32] ✅ Succès: load_stg_traitement.sql
+[2025-06-14 23:35:32] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_CHAMBRE' does not exist or not authorized.
+[2025-06-14 23:35:32] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_CHAMBRE' does not exist or not authorized.
+[2025-06-14 23:35:32] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_CONSULTATION' does not exist or not authorized.
+[2025-06-14 23:35:32] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_CONSULTATION' does not exist or not authorized.
+[2025-06-14 23:35:32] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_HOSPITALISATION' does not exist or not authorized.
+[2025-06-14 23:35:32] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_HOSPITALISATION' does not exist or not authorized.
+[2025-06-14 23:35:33] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_MEDICAMENT' does not exist or not authorized.
+[2025-06-14 23:35:33] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_MEDICAMENT' does not exist or not authorized.
+[2025-06-14 23:35:33] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_PATIENT' does not exist or not authorized.
+[2025-06-14 23:35:33] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_PATIENT' does not exist or not authorized.
+[2025-06-14 23:35:33] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_PERSONNEL' does not exist or not authorized.
+[2025-06-14 23:35:33] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_PERSONNEL' does not exist or not authorized.
+[2025-06-14 23:35:33] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_TRAITEMENT' does not exist or not authorized.
+[2025-06-14 23:35:33] ❌ Échec d’une instruction dans copy_into_wrk.sql → 002003 (42S02): SQL compilation error:
+Table 'PROJETNF26.WRK.WRK_TRAITEMENT' does not exist or not authorized.
+[2025-06-14 23:35:33] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-14 23:35:33] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-14 23:45:29] 🚀 Début du chargement pour la date simulée 20240504
+[2025-06-14 23:45:29] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-14 23:45:31] ✅ Succès: load_stg_chambre.sql
+[2025-06-14 23:45:31] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-14 23:45:32] ✅ Succès: load_stg_consultation.sql
+[2025-06-14 23:45:32] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-14 23:45:32] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-14 23:45:33] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-14 23:45:33] ✅ Succès: load_stg_medicament.sql
+[2025-06-14 23:45:33] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-14 23:45:34] ✅ Succès: load_stg_patient.sql
+[2025-06-14 23:45:34] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-14 23:45:35] ✅ Succès: load_stg_personnel.sql
+[2025-06-14 23:45:35] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-14 23:45:36] ✅ Succès: load_stg_traitement.sql
+[2025-06-14 23:45:36] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-14 23:45:37] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-14 23:45:37] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-14 23:45:38] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-14 23:45:38] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-14 23:45:39] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-14 23:45:39] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-14 23:45:39] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-14 23:45:40] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-14 23:45:40] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-14 23:45:40] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-14 23:45:41] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-14 23:45:41] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-14 23:45:42] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-14 23:45:42] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-14 23:45:42] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-14 23:47:38] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-14 23:47:39] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-14 23:47:39] ✅ Succès: load_stg_chambre.sql
+[2025-06-14 23:47:40] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-14 23:47:40] ✅ Succès: load_stg_consultation.sql
+[2025-06-14 23:47:41] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-14 23:47:42] ✅ Succès: load_stg_hospitalisation.sql
+[2025-06-14 23:47:42] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-14 23:47:43] ✅ Succès: load_stg_medicament.sql
+[2025-06-14 23:47:43] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-14 23:47:44] ✅ Succès: load_stg_patient.sql
+[2025-06-14 23:47:44] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-14 23:47:45] ✅ Succès: load_stg_personnel.sql
+[2025-06-14 23:47:45] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-14 23:47:46] ✅ Succès: load_stg_traitement.sql
+[2025-06-14 23:47:46] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-14 23:47:47] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-14 23:47:47] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-14 23:47:48] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-14 23:47:48] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-14 23:47:49] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-14 23:47:49] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-14 23:47:50] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-14 23:47:50] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-14 23:47:51] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-14 23:47:51] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-14 23:47:52] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-14 23:47:52] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-14 23:47:53] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-14 23:47:53] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-14 23:47:53] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 00:17:08] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 00:17:08] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 00:17:10] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 00:17:10] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 00:17:12] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 00:17:12] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 00:17:13] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 00:17:14] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 00:17:15] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 00:17:15] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 00:17:16] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 00:17:16] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 00:17:17] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 00:17:17] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 00:17:18] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 00:17:18] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 00:17:19] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 00:17:19] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 00:17:20] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 00:17:20] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 00:17:21] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 00:17:21] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 00:17:22] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 00:17:22] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 00:17:23] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 00:17:23] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 00:17:24] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 00:17:24] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 00:17:25] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 00:17:25] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 00:17:25] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 00:33:09] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 00:33:09] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 00:33:11] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 00:33:11] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 00:33:12] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 00:33:13] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 00:33:14] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 00:33:14] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 00:33:15] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 00:33:15] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 00:33:16] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 00:33:17] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 00:33:18] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 00:33:18] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 00:33:20] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 00:33:20] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 00:33:21] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 00:33:22] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 00:33:22] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 00:33:23] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 00:33:23] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 00:33:24] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 00:33:24] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 00:33:25] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 00:33:26] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 00:33:26] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 00:33:27] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 00:33:27] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 00:33:28] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 00:33:28] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 00:33:28] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc_R_PART.sql
+[2025-06-15 00:33:28] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 00:33:45] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 00:33:46] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 00:33:46] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 00:33:47] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 00:33:48] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 00:33:48] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 00:33:49] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 00:33:49] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 00:33:50] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 00:33:50] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 00:33:51] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 00:33:51] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 00:33:52] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 00:33:53] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 00:33:53] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 00:33:54] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 00:33:54] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 00:33:55] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 00:33:55] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 00:33:55] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 00:33:56] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 00:33:56] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 00:33:57] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 00:33:57] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 00:33:58] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 00:33:58] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 00:33:59] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 00:33:59] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 00:34:00] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 00:34:00] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 00:34:00] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 00:34:01] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 00:34:01] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 00:34:01] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 01:28:51] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 01:28:51] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 01:28:53] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 01:28:54] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 01:28:55] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 01:28:56] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 01:28:57] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 01:28:57] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 01:28:59] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 01:28:59] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 01:29:00] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 01:29:01] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 01:29:02] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 01:29:02] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 01:29:04] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 01:29:04] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 01:29:05] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 01:29:05] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 01:29:06] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 01:29:06] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 01:29:07] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 01:29:08] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 01:29:09] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:29:09] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 01:29:10] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 01:29:10] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 01:29:11] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 01:29:11] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 01:29:12] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:29:12] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 01:29:12] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 01:29:13] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:29:14] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:29:14] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 01:29:14] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 01:29:14] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:29:14] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 01:29:15] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 01:29:15] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_o_INDV.sql
+[2025-06-15 01:29:15] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 01:29:15] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_o_TELP.sql
+[2025-06-15 01:29:15] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 01:29:15] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_o_ADDR.sql
+[2025-06-15 01:29:15] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 01:29:15] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_o_STFF.sql
+[2025-06-15 01:29:15] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 01:29:15] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_o_TRET.sql
+[2025-06-15 01:29:15] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 01:29:15] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_o_CONS.sql
+[2025-06-15 01:29:15] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 01:29:15] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_o_HOSP.sql
+[2025-06-15 01:29:15] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 01:29:15] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_soc_R_ROOM.sql
+[2025-06-15 01:29:15] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 01:31:29] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 01:31:29] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 01:31:30] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 01:31:31] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 01:31:32] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 01:31:32] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 01:31:33] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 01:31:34] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 01:31:35] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 01:31:35] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 01:31:36] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 01:31:36] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 01:31:37] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 01:31:38] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 01:31:38] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 01:31:39] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 01:31:39] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 01:31:40] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 01:31:40] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 01:31:41] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 01:31:41] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 01:31:42] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 01:31:42] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:31:43] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 01:31:44] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 01:31:44] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 01:31:44] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 01:31:45] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 01:31:45] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:31:45] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 01:31:45] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 01:31:46] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:31:47] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:31:47] 📦 Fichier SOC exécuté avec succès : load_soc\load_soc_R_PART.sql
+[2025-06-15 01:31:47] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 01:31:47] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:31:47] 📦 Fichier SOC exécuté avec succès : load_soc\load_soc_R_MEDC.sql
+[2025-06-15 01:31:47] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 01:31:47] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc\load_O_INDV.sql
+[2025-06-15 01:31:47] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 01:31:47] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc\load_O_TELP.sql
+[2025-06-15 01:31:47] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 01:31:47] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc\load_O_ADDR.sql
+[2025-06-15 01:31:47] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 01:31:47] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc\load_O_STFF.sql
+[2025-06-15 01:31:47] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 01:31:47] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc\load_O_TRET.sql
+[2025-06-15 01:31:47] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 01:31:47] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc\load_O_CONS.sql
+[2025-06-15 01:31:47] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 01:31:47] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc\load_O_HOSP.sql
+[2025-06-15 01:31:47] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 01:31:47] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc\load_soc_R_ROOM.sql
+[2025-06-15 01:31:47] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 01:35:04] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 01:35:05] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 01:35:06] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 01:35:06] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 01:35:07] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 01:35:07] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 01:35:08] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 01:35:08] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 01:35:09] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 01:35:10] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 01:35:11] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 01:35:11] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 01:35:12] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 01:35:12] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 01:35:13] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 01:35:14] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 01:35:14] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 01:35:15] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 01:35:16] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 01:35:16] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 01:35:17] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 01:35:17] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 01:35:18] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:35:18] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 01:35:19] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 01:35:19] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 01:35:20] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 01:35:21] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 01:35:21] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:35:21] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 01:35:21] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 01:35:22] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:35:23] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:35:23] 📦 Fichier SOC exécuté avec succès : load_soc\load_soc_R_PART.sql
+[2025-06-15 01:35:23] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 01:35:23] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:35:23] 📦 Fichier SOC exécuté avec succès : load_soc\load_soc_R_MEDC.sql
+[2025-06-15 01:35:23] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 01:35:25] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 01:35:25] 📦 Fichier SOC exécuté avec succès : load_soc\load_soc_O_INDV.sql
+[2025-06-15 01:35:25] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 01:35:25] 📦 Fichier SOC exécuté avec succès : load_soc\load_soc_O_TELP.sql
+[2025-06-15 01:35:25] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 01:35:25] 📦 Fichier SOC exécuté avec succès : load_soc\load_soc_O_ADDR.sql
+[2025-06-15 01:35:25] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 01:35:25] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 01:35:25] 📦 Fichier SOC exécuté avec succès : load_soc\load_soc_O_STFF.sql
+[2025-06-15 01:35:25] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 01:35:25] 📦 Fichier SOC exécuté avec succès : load_soc\load_soc_O_TRET.sql
+[2025-06-15 01:35:25] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 01:35:25] 📦 Fichier SOC exécuté avec succès : load_soc\load_soc_O_CONS.sql
+[2025-06-15 01:35:25] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 01:35:25] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc\load_soc_O_HOSP.sql
+[2025-06-15 01:35:25] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 01:35:25] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc\load_soc_R_ROOM.sql
+[2025-06-15 01:35:25] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 01:37:45] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 01:37:46] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 01:37:46] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 01:37:47] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 01:37:48] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 01:37:48] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 01:37:49] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 01:37:49] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 01:37:50] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 01:37:50] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 01:37:51] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 01:37:52] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 01:37:52] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 01:37:53] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 01:37:54] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 01:37:54] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 01:37:55] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 01:37:55] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 01:37:56] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 01:37:57] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 01:37:57] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 01:37:57] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 01:37:58] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:37:58] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 01:37:59] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 01:37:59] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 01:38:00] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 01:38:00] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 01:38:01] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:38:01] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 01:38:01] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 01:38:01] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:38:02] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:38:02] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 01:38:02] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 01:38:03] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:38:03] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 01:38:03] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 01:38:04] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 01:38:04] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 01:38:04] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 01:38:04] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 01:38:04] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 01:38:04] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 01:38:04] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 01:38:04] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 01:38:04] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 01:38:04] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 01:38:04] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 01:38:04] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 01:38:04] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 01:38:04] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 01:38:04] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_soc_O_HOSP.sql
+[2025-06-15 01:38:04] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 01:38:04] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_soc_R_ROOM.sql
+[2025-06-15 01:38:04] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 01:41:07] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 01:41:07] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 01:41:08] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 01:41:09] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 01:41:10] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 01:41:10] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 01:41:11] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 01:41:11] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 01:41:12] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 01:41:13] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 01:41:14] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 01:41:14] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 01:41:15] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 01:41:15] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 01:41:16] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 01:41:16] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 01:41:17] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 01:41:17] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 01:41:18] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 01:41:18] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 01:41:19] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 01:41:19] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 01:41:20] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:41:20] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 01:41:21] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 01:41:21] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 01:41:22] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 01:41:22] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 01:41:23] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:41:23] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 01:41:23] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 01:41:23] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:41:24] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:41:24] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 01:41:24] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 01:41:25] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:41:25] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 01:41:25] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 01:41:25] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 01:41:25] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 01:41:25] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 01:41:25] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 01:41:25] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 01:41:25] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 01:41:25] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 01:41:26] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 01:41:26] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 01:41:26] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 01:41:26] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 01:41:26] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 01:41:26] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 01:41:26] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 01:41:26] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_soc_O_HOSP.sql
+[2025-06-15 01:41:26] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 01:41:26] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_soc_R_ROOM.sql
+[2025-06-15 01:41:26] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 01:42:52] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 01:42:52] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 01:42:53] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 01:42:53] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 01:42:54] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 01:42:54] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 01:42:55] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 01:42:56] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 01:42:57] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 01:42:57] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 01:42:58] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 01:42:58] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 01:42:59] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 01:42:59] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 01:43:00] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 01:43:01] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 01:43:01] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 01:43:02] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 01:43:02] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 01:43:03] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 01:43:03] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 01:43:04] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 01:43:04] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:43:05] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 01:43:05] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 01:43:06] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 01:43:06] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 01:43:06] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 01:43:07] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:43:07] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 01:43:07] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 01:43:08] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:43:09] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:43:09] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 01:43:09] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 01:43:09] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:43:09] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 01:43:09] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 01:43:10] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 01:43:10] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 01:43:10] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 01:43:10] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 01:43:10] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 01:43:10] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 01:43:10] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 01:43:10] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 01:43:10] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 01:43:10] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 01:43:10] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 01:43:10] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 01:43:10] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 01:43:10] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 01:43:10] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_soc_O_HOSP.sql
+[2025-06-15 01:43:10] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 01:43:10] ⚠️ Fichier introuvable : c:\Users\16927\Downloads\NF26_Final_git\nf26-projet\SourceCode\insert_data\load_soc/load_soc_R_ROOM.sql
+[2025-06-15 01:43:10] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 01:45:59] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 01:46:00] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 01:46:01] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 01:46:01] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 01:46:02] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 01:46:02] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 01:46:03] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 01:46:04] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 01:46:05] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 01:46:05] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 01:46:06] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 01:46:06] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 01:46:07] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 01:46:08] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 01:46:08] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 01:46:09] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 01:46:09] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 01:46:10] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 01:46:10] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 01:46:11] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 01:46:11] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 01:46:11] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 01:46:12] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:46:13] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 01:46:13] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 01:46:13] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 01:46:14] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 01:46:14] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 01:46:15] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:46:15] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 01:46:15] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 01:46:16] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:46:16] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:46:16] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 01:46:16] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 01:46:17] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:46:17] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 01:46:17] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 01:46:17] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 01:46:17] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 01:46:17] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 01:46:17] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 01:46:17] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 01:46:17] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 01:46:17] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 01:46:18] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 01:46:18] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 01:46:18] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 01:46:18] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 01:46:18] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 01:46:18] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 01:46:18] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 01:46:18] ❌ SOC SQL 执行失败: 100035 (22007): DML operation to table SOC.O_HOSP failed on column HOSP_FINL_RATE with error: Timestamp '17.14' is not recognized | SQL: MERGE INTO SOC.O_HOSP AS T
+USING (
+    SELECT
+        H.ID_H...
+[2025-06-15 01:46:18] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_HOSP.sql
+[2025-06-15 01:46:18] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 01:46:18] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_ROOM.sql
+[2025-06-15 01:46:18] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 01:55:39] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 01:55:39] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 01:55:40] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 01:55:40] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 01:55:41] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 01:55:41] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 01:55:42] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 01:55:42] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 01:55:43] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 01:55:43] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 01:55:44] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 01:55:44] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 01:55:45] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 01:55:45] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 01:55:45] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 01:55:46] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 01:55:46] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 01:55:46] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 01:55:47] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 01:55:47] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 01:55:47] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 01:55:48] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 01:55:48] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:55:48] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 01:55:49] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 01:55:49] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 01:55:50] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 01:55:50] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 01:55:50] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 01:55:50] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 01:55:50] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 01:55:51] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:55:52] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:55:52] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 01:55:52] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 01:55:52] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 01:55:52] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 01:55:52] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 01:55:53] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 01:55:53] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 01:55:53] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 01:55:53] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 01:55:53] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 01:55:53] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 01:55:53] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 01:55:53] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 01:55:53] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 01:55:53] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 01:55:53] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 01:55:53] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 01:55:53] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 01:55:53] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 01:55:54] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_HOSP AS T
+USING (
+    SELECT
+        H.ID_H...
+[2025-06-15 01:55:54] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_HOSP.sql
+[2025-06-15 01:55:54] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 01:55:54] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_ROOM.sql
+[2025-06-15 01:55:54] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 02:02:25] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 02:02:26] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 02:02:27] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 02:02:27] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 02:02:28] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 02:02:29] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 02:02:30] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 02:02:30] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 02:02:31] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 02:02:31] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 02:02:32] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 02:02:33] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 02:02:33] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 02:02:34] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 02:02:35] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 02:02:35] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 02:02:36] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 02:02:36] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 02:02:37] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 02:02:37] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 02:02:38] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 02:02:38] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 02:02:39] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 02:02:39] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 02:02:40] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 02:02:40] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 02:02:41] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 02:02:41] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 02:02:42] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 02:02:42] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 02:02:42] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 02:02:42] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:02:43] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:02:43] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 02:02:43] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 02:02:44] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:02:44] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 02:02:44] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 02:02:44] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 02:02:44] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 02:02:44] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 02:02:44] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 02:02:44] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 02:02:44] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 02:02:44] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 02:02:45] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 02:02:45] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 02:02:45] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 02:02:45] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 02:02:45] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 02:02:45] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 02:02:45] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 02:02:46] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_HOSP AS T
+USING (
+    SELECT
+        H.ID_H...
+[2025-06-15 02:02:46] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_HOSP.sql
+[2025-06-15 02:02:46] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 02:02:46] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_ROOM AS target
+USING (
+    SELECT
+        N...
+[2025-06-15 02:02:46] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_ROOM.sql
+[2025-06-15 02:02:46] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 02:05:25] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 02:05:26] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 02:05:27] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 02:05:27] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 02:05:28] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 02:05:28] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 02:05:29] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 02:05:29] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 02:05:30] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 02:05:31] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 02:05:32] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 02:05:32] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 02:05:33] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 02:05:33] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 02:05:34] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 02:05:34] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 02:05:35] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 02:05:35] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 02:05:36] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 02:05:36] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 02:05:37] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 02:05:37] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 02:05:38] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 02:05:38] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 02:05:39] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 02:05:39] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 02:05:40] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 02:05:40] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 02:05:41] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 02:05:41] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 02:05:41] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 02:05:41] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:05:42] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:05:42] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 02:05:42] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 02:05:43] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:05:43] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 02:05:43] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 02:05:44] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 02:05:44] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 02:05:44] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 02:05:44] ✅ SOC SQL 执行成功: UPDATE SOC.O_TELP T
+SET END_VALD_DTTM = S.TS_CREATION_PATIEN...
+[2025-06-15 02:05:45] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_TELP (
+    PART_ID, CNTR_IND, TELP_NUM,
+  ...
+[2025-06-15 02:05:45] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 02:05:45] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 02:05:45] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 02:05:45] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 02:05:45] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 02:05:45] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 02:05:45] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 02:05:45] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 02:05:45] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 02:05:45] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 02:05:45] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 02:05:46] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_HOSP AS T
+USING (
+    SELECT
+        H.ID_H...
+[2025-06-15 02:05:46] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_HOSP.sql
+[2025-06-15 02:05:46] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 02:05:47] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_ROOM AS target
+USING (
+    SELECT
+        N...
+[2025-06-15 02:05:47] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_ROOM.sql
+[2025-06-15 02:05:47] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 02:09:18] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 02:09:18] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 02:09:19] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 02:09:20] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 02:09:21] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 02:09:21] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 02:09:22] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 02:09:22] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 02:09:23] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 02:09:23] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 02:09:24] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 02:09:24] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 02:09:25] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 02:09:26] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 02:09:26] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 02:09:27] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 02:09:27] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 02:09:28] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 02:09:28] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 02:09:28] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 02:09:29] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 02:09:30] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 02:09:30] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 02:09:30] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 02:09:31] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 02:09:31] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 02:09:32] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 02:09:32] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 02:09:33] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 02:09:33] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 02:09:33] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 02:09:33] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:09:34] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:09:34] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 02:09:34] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 02:09:35] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:09:35] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 02:09:35] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 02:09:35] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 02:09:35] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 02:09:35] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 02:09:36] ✅ SOC SQL 执行成功: UPDATE SOC.O_TELP T
+SET END_VALD_DTTM = S.TS_CREATION_PATIEN...
+[2025-06-15 02:09:37] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_TELP (
+    PART_ID, CNTR_IND, TELP_NUM,
+  ...
+[2025-06-15 02:09:37] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 02:09:37] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 02:09:37] ✅ SOC SQL 执行成功: UPDATE SOC.O_ADDR T
+SET T.END_VALD_DTTM = S.TS_CREATION_PATI...
+[2025-06-15 02:09:37] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_ADDR (
+    PART_ID, STRT_NUM, STRT_DSC, CO...
+[2025-06-15 02:09:37] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 02:09:37] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 02:09:38] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 02:09:38] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 02:09:38] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 02:09:38] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 02:09:38] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 02:09:38] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_CONS AS T
+USING (
+    SELECT
+        C.ID_C...
+[2025-06-15 02:09:38] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 02:09:38] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 02:09:39] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_HOSP AS T
+USING (
+    SELECT
+        H.ID_H...
+[2025-06-15 02:09:39] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_HOSP.sql
+[2025-06-15 02:09:39] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 02:09:39] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_ROOM AS target
+USING (
+    SELECT
+        N...
+[2025-06-15 02:09:39] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_ROOM.sql
+[2025-06-15 02:09:39] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 02:50:42] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 02:50:42] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 02:50:43] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 02:50:44] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 02:50:45] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 02:50:45] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 02:50:47] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 02:50:47] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 02:50:48] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 02:50:49] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 02:50:50] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 02:50:50] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 02:50:51] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 02:50:51] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 02:50:52] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 02:50:53] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 02:50:53] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 02:50:53] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 02:50:54] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 02:50:55] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 02:50:55] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 02:50:55] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 02:50:56] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 02:50:56] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 02:50:57] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 02:50:57] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 02:50:58] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 02:50:58] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 02:50:59] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 02:50:59] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 02:50:59] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 02:50:59] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:51:00] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:51:00] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 02:51:00] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 02:51:01] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:51:01] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 02:51:01] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 02:51:02] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 02:51:02] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 02:51:02] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 02:51:03] ✅ SOC SQL 执行成功: UPDATE SOC.O_TELP T
+SET END_VALD_DTTM = S.TS_CREATION_PATIEN...
+[2025-06-15 02:51:03] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_TELP (
+    PART_ID, CNTR_IND, TELP_NUM,
+  ...
+[2025-06-15 02:51:03] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 02:51:03] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 02:51:04] ✅ SOC SQL 执行成功: UPDATE SOC.O_ADDR T
+SET T.END_VALD_DTTM = S.TS_CREATION_PATI...
+[2025-06-15 02:51:05] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_ADDR (
+    PART_ID, STRT_NUM, STRT_DSC, CO...
+[2025-06-15 02:51:05] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 02:51:05] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 02:51:05] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 02:51:05] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 02:51:05] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 02:51:06] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_TRET AS T
+USING (
+    SELECT
+        ST.ID_...
+[2025-06-15 02:51:06] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 02:51:06] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 02:51:07] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_CONS AS T
+USING (
+    SELECT
+        C.ID_C...
+[2025-06-15 02:51:07] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 02:51:07] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 02:51:07] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_HOSP AS T
+USING (
+    SELECT
+        H.ID_H...
+[2025-06-15 02:51:07] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_HOSP.sql
+[2025-06-15 02:51:07] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 02:51:08] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_ROOM AS target
+USING (
+    SELECT
+        N...
+[2025-06-15 02:51:08] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_ROOM.sql
+[2025-06-15 02:51:08] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 02:53:15] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 02:53:16] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 02:53:16] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 02:53:17] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 02:53:18] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 02:53:18] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 02:53:19] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 02:53:20] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 02:53:20] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 02:53:21] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 02:53:22] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 02:53:22] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 02:53:23] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 02:53:23] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 02:53:24] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 02:53:24] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 02:53:25] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 02:53:25] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 02:53:26] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 02:53:26] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 02:53:27] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 02:53:27] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 02:53:28] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 02:53:28] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 02:53:29] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 02:53:29] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 02:53:30] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 02:53:30] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 02:53:31] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 02:53:31] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 02:53:31] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 02:53:31] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:53:32] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:53:32] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 02:53:32] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 02:53:32] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:53:32] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 02:53:32] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 02:53:33] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 02:53:33] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 02:53:33] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 02:53:34] ✅ SOC SQL 执行成功: UPDATE SOC.O_TELP T
+SET END_VALD_DTTM = S.TS_CREATION_PATIEN...
+[2025-06-15 02:53:34] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_TELP (
+    PART_ID, CNTR_IND, TELP_NUM,
+  ...
+[2025-06-15 02:53:34] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 02:53:34] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 02:53:35] ✅ SOC SQL 执行成功: UPDATE SOC.O_ADDR T
+SET T.END_VALD_DTTM = S.TS_CREATION_PATI...
+[2025-06-15 02:53:35] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_ADDR (
+    PART_ID, STRT_NUM, STRT_DSC, CO...
+[2025-06-15 02:53:35] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 02:53:35] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 02:53:36] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 02:53:36] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 02:53:36] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 02:53:36] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_TRET AS T
+USING (
+    SELECT
+        ST.ID_...
+[2025-06-15 02:53:36] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 02:53:36] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 02:53:37] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_CONS AS T
+USING (
+    SELECT
+        C.ID_C...
+[2025-06-15 02:53:37] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 02:53:37] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 02:53:38] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_HOSP AS T
+USING (
+    SELECT
+        H.ID_H...
+[2025-06-15 02:53:38] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_HOSP.sql
+[2025-06-15 02:53:38] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 02:53:38] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_ROOM AS target
+USING (
+    SELECT
+        N...
+[2025-06-15 02:53:38] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_ROOM.sql
+[2025-06-15 02:53:38] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 02:56:23] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 02:56:24] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 02:56:25] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 02:56:25] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 02:56:26] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 02:56:26] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 02:56:27] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 02:56:28] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 02:56:28] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 02:56:29] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 02:56:30] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 02:56:30] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 02:56:31] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 02:56:31] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 02:56:32] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 02:56:33] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 02:56:33] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 02:56:34] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 02:56:34] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 02:56:35] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 02:56:35] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 02:56:35] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 02:56:36] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 02:56:36] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 02:56:37] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 02:56:37] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 02:56:38] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 02:56:38] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 02:56:39] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 02:56:39] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 02:56:39] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 02:56:39] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:56:40] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:56:40] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 02:56:40] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 02:56:40] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 02:56:40] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 02:56:40] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 02:56:41] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 02:56:41] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 02:56:41] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 02:56:41] ✅ SOC SQL 执行成功: UPDATE SOC.O_TELP T
+SET END_VALD_DTTM = S.TS_CREATION_PATIEN...
+[2025-06-15 02:56:42] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_TELP (
+    PART_ID, CNTR_IND, TELP_NUM,
+  ...
+[2025-06-15 02:56:42] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 02:56:42] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 02:56:43] ✅ SOC SQL 执行成功: UPDATE SOC.O_ADDR T
+SET T.END_VALD_DTTM = S.TS_CREATION_PATI...
+[2025-06-15 02:56:43] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_ADDR (
+    PART_ID, STRT_NUM, STRT_DSC, CO...
+[2025-06-15 02:56:43] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 02:56:43] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 02:56:44] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 02:56:44] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 02:56:44] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 02:56:44] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_TRET AS T
+USING (
+    SELECT
+        ST.ID_...
+[2025-06-15 02:56:44] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 02:56:44] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 02:56:45] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_CONS AS T
+USING (
+    SELECT
+        C.ID_C...
+[2025-06-15 02:56:45] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 02:56:45] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 02:56:46] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_HOSP AS T
+USING (
+    SELECT
+        H.ID_H...
+[2025-06-15 02:56:46] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_HOSP.sql
+[2025-06-15 02:56:46] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 02:56:47] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_ROOM AS target
+USING (
+    SELECT
+        N...
+[2025-06-15 02:56:47] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_ROOM.sql
+[2025-06-15 02:56:47] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 03:00:33] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 03:00:33] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 03:00:34] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 03:00:35] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 03:00:36] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 03:00:37] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 03:00:38] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 03:00:38] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 03:00:39] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 03:00:40] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 03:00:41] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 03:00:41] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 03:00:42] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 03:00:42] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 03:00:43] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 03:00:44] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 03:00:44] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 03:00:45] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 03:00:46] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 03:00:46] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 03:00:47] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 03:00:47] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 03:00:48] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 03:00:48] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 03:00:49] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 03:00:50] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 03:00:50] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 03:00:51] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 03:00:52] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 03:00:52] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 03:00:52] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 03:00:52] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 03:00:53] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 03:00:53] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 03:00:53] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 03:00:54] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 03:00:54] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 03:00:54] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 03:00:55] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 03:00:55] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 03:00:55] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 03:00:56] ✅ SOC SQL 执行成功: UPDATE SOC.O_TELP T
+SET END_VALD_DTTM = S.TS_CREATION_PATIEN...
+[2025-06-15 03:00:56] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_TELP (
+    PART_ID, CNTR_IND, TELP_NUM,
+  ...
+[2025-06-15 03:00:56] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 03:00:56] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 03:00:57] ✅ SOC SQL 执行成功: UPDATE SOC.O_ADDR T
+SET T.END_VALD_DTTM = S.TS_CREATION_PATI...
+[2025-06-15 03:00:58] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_ADDR (
+    PART_ID, STRT_NUM, STRT_DSC, CO...
+[2025-06-15 03:00:58] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 03:00:58] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 03:00:58] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 03:00:58] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 03:00:58] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 03:01:00] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_TRET AS T
+USING (
+    SELECT
+        ST.ID_...
+[2025-06-15 03:01:00] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 03:01:00] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 03:01:01] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_CONS AS T
+USING (
+    SELECT
+        C.ID_C...
+[2025-06-15 03:01:01] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 03:01:01] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 03:01:01] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_HOSP AS T
+USING (
+    SELECT
+        H.ID_H...
+[2025-06-15 03:01:01] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_HOSP.sql
+[2025-06-15 03:01:01] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 03:01:03] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_ROOM AS target
+USING (
+    SELECT
+        N...
+[2025-06-15 03:01:03] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_ROOM.sql
+[2025-06-15 03:01:03] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 03:03:19] 🚀 Début du chargement pour la date simulée 20240503
+[2025-06-15 03:03:19] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 03:03:20] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 03:03:21] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 03:03:21] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 03:03:22] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 03:03:23] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 03:03:23] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 03:03:24] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 03:03:25] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 03:03:26] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 03:03:26] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 03:03:27] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 03:03:28] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 03:03:28] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 03:03:28] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 03:03:29] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 03:03:30] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 03:03:31] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 03:03:32] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 03:03:32] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 03:03:32] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 03:03:33] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 03:03:33] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 03:03:34] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 03:03:34] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 03:03:35] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 03:03:35] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 03:03:36] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 03:03:36] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 03:03:36] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 03:03:37] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 03:03:37] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 03:03:37] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 03:03:37] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 03:03:38] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 03:03:38] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 03:03:38] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 03:03:39] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 03:03:39] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 03:03:39] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 03:03:39] ✅ SOC SQL 执行成功: UPDATE SOC.O_TELP T
+SET END_VALD_DTTM = S.TS_CREATION_PATIEN...
+[2025-06-15 03:03:40] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_TELP (
+    PART_ID, CNTR_IND, TELP_NUM,
+  ...
+[2025-06-15 03:03:40] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 03:03:40] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 03:03:40] ✅ SOC SQL 执行成功: UPDATE SOC.O_ADDR T
+SET T.END_VALD_DTTM = S.TS_CREATION_PATI...
+[2025-06-15 03:03:41] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_ADDR (
+    PART_ID, STRT_NUM, STRT_DSC, CO...
+[2025-06-15 03:03:41] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 03:03:41] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 03:03:42] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 03:03:42] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 03:03:42] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 03:03:43] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_TRET AS T
+USING (
+    SELECT
+        ST.ID_...
+[2025-06-15 03:03:43] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 03:03:43] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 03:03:44] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_CONS AS T
+USING (
+    SELECT
+        C.ID_C...
+[2025-06-15 03:03:44] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 03:03:44] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 03:03:45] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_HOSP AS T
+USING (
+    SELECT
+        H.ID_H...
+[2025-06-15 03:03:45] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_HOSP.sql
+[2025-06-15 03:03:45] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 03:03:46] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_ROOM AS target
+USING (
+    SELECT
+        N...
+[2025-06-15 03:03:46] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_ROOM.sql
+[2025-06-15 03:03:46] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 03:04:39] 🚀 Début du chargement pour la date simulée 20240504
+[2025-06-15 03:04:39] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 03:04:40] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 03:04:41] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 03:04:42] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 03:04:42] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 03:04:43] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 03:04:43] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 03:04:44] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 03:04:44] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 03:04:45] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 03:04:45] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 03:04:46] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 03:04:46] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 03:04:47] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 03:04:48] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 03:04:49] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 03:04:49] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 03:04:50] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 03:04:50] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 03:04:51] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 03:04:51] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 03:04:52] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 03:04:52] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 03:04:52] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 03:04:53] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 03:04:53] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 03:04:54] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 03:04:54] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 03:04:54] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 03:04:54] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 03:04:55] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 03:04:56] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 03:04:56] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 03:04:56] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 03:04:56] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 03:04:56] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 03:04:56] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 03:04:57] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 03:04:57] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 03:04:57] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 03:04:57] ✅ SOC SQL 执行成功: UPDATE SOC.O_TELP T
+SET END_VALD_DTTM = S.TS_CREATION_PATIEN...
+[2025-06-15 03:04:58] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_TELP (
+    PART_ID, CNTR_IND, TELP_NUM,
+  ...
+[2025-06-15 03:04:58] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 03:04:58] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 03:04:59] ✅ SOC SQL 执行成功: UPDATE SOC.O_ADDR T
+SET T.END_VALD_DTTM = S.TS_CREATION_PATI...
+[2025-06-15 03:04:59] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_ADDR (
+    PART_ID, STRT_NUM, STRT_DSC, CO...
+[2025-06-15 03:04:59] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 03:04:59] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 03:05:00] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 03:05:00] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 03:05:00] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 03:05:01] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_TRET AS T
+USING (
+    SELECT
+        ST.ID_...
+[2025-06-15 03:05:01] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 03:05:01] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 03:05:02] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_CONS AS T
+USING (
+    SELECT
+        C.ID_C...
+[2025-06-15 03:05:02] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 03:05:02] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 03:05:03] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_HOSP AS T
+USING (
+    SELECT
+        H.ID_H...
+[2025-06-15 03:05:03] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_HOSP.sql
+[2025-06-15 03:05:03] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 03:05:04] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_ROOM AS target
+USING (
+    SELECT
+        N...
+[2025-06-15 03:05:04] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_ROOM.sql
+[2025-06-15 03:05:04] ✅ Tous les scripts de chargement ont été exécutés
+[2025-06-15 03:07:33] 🚀 Début du chargement pour la date simulée 20240505
+[2025-06-15 03:07:33] Table STG.STG_CHAMBRE vidée (TRUNCATE)
+[2025-06-15 03:07:34] ✅ Succès: load_stg/load_stg_chambre.sql
+[2025-06-15 03:07:35] Table STG.STG_CONSULTATION vidée (TRUNCATE)
+[2025-06-15 03:07:36] ✅ Succès: load_stg/load_stg_consultation.sql
+[2025-06-15 03:07:36] Table STG.STG_HOSPITALISATION vidée (TRUNCATE)
+[2025-06-15 03:07:37] ✅ Succès: load_stg/load_stg_hospitalisation.sql
+[2025-06-15 03:07:38] Table STG.STG_MEDICAMENT vidée (TRUNCATE)
+[2025-06-15 03:07:39] ✅ Succès: load_stg/load_stg_medicament.sql
+[2025-06-15 03:07:39] Table STG.STG_PATIENT vidée (TRUNCATE)
+[2025-06-15 03:07:40] ✅ Succès: load_stg/load_stg_patient.sql
+[2025-06-15 03:07:41] Table STG.STG_PERSONNEL vidée (TRUNCATE)
+[2025-06-15 03:07:41] ✅ Succès: load_stg/load_stg_personnel.sql
+[2025-06-15 03:07:42] Table STG.STG_TRAITEMENT vidée (TRUNCATE)
+[2025-06-15 03:07:43] ✅ Succès: load_stg/load_stg_traitement.sql
+[2025-06-15 03:07:43] ✅ Succès (WRK SQL): -- === CHAMBRE ===
+TRUNCATE TABLE WRK.WRK_CHAMBRE...
+[2025-06-15 03:07:44] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CHAMBRE
+SELECT * FROM STG.STG_...
+[2025-06-15 03:07:44] ✅ Succès (WRK SQL): -- === CONSULTATION ===
+TRUNCATE TABLE WRK.WRK_CON...
+[2025-06-15 03:07:44] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_CONSULTATION
+SELECT * FROM STG...
+[2025-06-15 03:07:45] ✅ Succès (WRK SQL): -- === HOSPITALISATION ===
+TRUNCATE TABLE WRK.WRK_...
+[2025-06-15 03:07:45] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_HOSPITALISATION
+SELECT * FROM ...
+[2025-06-15 03:07:46] ✅ Succès (WRK SQL): -- === MEDICAMENT ===
+TRUNCATE TABLE WRK.WRK_MEDIC...
+[2025-06-15 03:07:46] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_MEDICAMENT
+SELECT * FROM STG.S...
+[2025-06-15 03:07:46] ✅ Succès (WRK SQL): -- === PATIENT ===
+TRUNCATE TABLE WRK.WRK_PATIENT...
+[2025-06-15 03:07:47] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PATIENT
+SELECT * FROM STG.STG_...
+[2025-06-15 03:07:47] ✅ Succès (WRK SQL): -- === PERSONNEL ===
+TRUNCATE TABLE WRK.WRK_PERSON...
+[2025-06-15 03:07:48] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_PERSONNEL
+SELECT * FROM STG.ST...
+[2025-06-15 03:07:48] ✅ Succès (WRK SQL): -- === TRAITEMENT ===
+TRUNCATE TABLE WRK.WRK_TRAIT...
+[2025-06-15 03:07:49] ✅ Succès (WRK SQL): INSERT INTO WRK.WRK_TRAITEMENT
+SELECT * FROM STG.S...
+[2025-06-15 03:07:49] 📦 Fichier exécuté avec succès : copy_into_wrk.sql
+[2025-06-15 03:07:49] 🚀 Début chargement de SOC.R_PART
+[2025-06-15 03:07:49] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 03:07:50] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_PART AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 03:07:50] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_PART.sql
+[2025-06-15 03:07:50] 🚀 Début chargement de SOC.R_MEDC
+[2025-06-15 03:07:51] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_MEDC AS T
+USING (
+    SELECT 
+        ABS(H...
+[2025-06-15 03:07:51] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_MEDC.sql
+[2025-06-15 03:07:51] 🚀 Début chargement de SOC.O_INDV
+[2025-06-15 03:07:52] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_INDV AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 03:07:52] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_INDV.sql
+[2025-06-15 03:07:52] 🚀 Début chargement de SOC.O_TELP
+[2025-06-15 03:07:52] ✅ SOC SQL 执行成功: UPDATE SOC.O_TELP T
+SET END_VALD_DTTM = S.TS_CREATION_PATIEN...
+[2025-06-15 03:07:53] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_TELP (
+    PART_ID, CNTR_IND, TELP_NUM,
+  ...
+[2025-06-15 03:07:53] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TELP.sql
+[2025-06-15 03:07:53] 🚀 Début chargement de SOC.O_ADDR
+[2025-06-15 03:07:54] ✅ SOC SQL 执行成功: UPDATE SOC.O_ADDR T
+SET T.END_VALD_DTTM = S.TS_CREATION_PATI...
+[2025-06-15 03:07:54] ✅ SOC SQL 执行成功: INSERT INTO SOC.O_ADDR (
+    PART_ID, STRT_NUM, STRT_DSC, CO...
+[2025-06-15 03:07:54] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_ADDR.sql
+[2025-06-15 03:07:54] 🚀 Début chargement de SOC.O_STFF
+[2025-06-15 03:07:55] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_STFF AS T
+USING (
+    SELECT
+        RP.PAR...
+[2025-06-15 03:07:55] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_STFF.sql
+[2025-06-15 03:07:55] 🚀 Début chargement de SOC.O_TRET
+[2025-06-15 03:07:56] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_TRET AS T
+USING (
+    SELECT
+        ST.ID_...
+[2025-06-15 03:07:56] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_TRET.sql
+[2025-06-15 03:07:56] 🚀 Début chargement de SOC.O_CONS
+[2025-06-15 03:07:57] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_CONS AS T
+USING (
+    SELECT
+        C.ID_C...
+[2025-06-15 03:07:57] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_CONS.sql
+[2025-06-15 03:07:57] 🚀 Début chargement de SOC.O_HOSP
+[2025-06-15 03:07:57] ✅ SOC SQL 执行成功: MERGE INTO SOC.O_HOSP AS T
+USING (
+    SELECT
+        H.ID_H...
+[2025-06-15 03:07:57] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_O_HOSP.sql
+[2025-06-15 03:07:57] 🚀 Début chargement de SOC.R_ROOM
+[2025-06-15 03:07:58] ✅ SOC SQL 执行成功: MERGE INTO SOC.R_ROOM AS target
+USING (
+    SELECT
+        N...
+[2025-06-15 03:07:58] 📦 Fichier SOC exécuté avec succès : load_soc/load_soc_R_ROOM.sql
+[2025-06-15 03:07:58] ✅ Tous les scripts de chargement ont été exécutés

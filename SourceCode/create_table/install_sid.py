@@ -70,12 +70,14 @@ if __name__ == "__main__":
     run_sql_file("create_database.sql", label="Création du database et des schémas")
     cursor.execute("USE SCHEMA STG")
     run_sql_file("create_stg_tables.sql", label="Création des tables STG")
+    
     cursor.execute("USE SCHEMA WRK")
     run_sql_file("create_wrk_tables.sql", label="Création des tables WRK")
+
     cursor.execute("USE SCHEMA SOC")
     run_sql_file("create_soc_tables.sql", label="Création des tables SOC")
-    cursor.execute("USE SCHEMA TCH")
-    run_sql_file("create_tch_tables.sql", label="Création des tables TCH")
+    #cursor.execute("USE SCHEMA TCH")
+    #run_sql_file("create_tch_tables.sql", label="Création des tables TCH")
 
 
     # 设置上下文
